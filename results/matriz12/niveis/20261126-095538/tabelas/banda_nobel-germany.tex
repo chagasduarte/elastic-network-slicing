@@ -1,0 +1,45 @@
+% fonte: results/matriz12/niveis/20261126-095538/todos_agregados.csv, colunas bandwidth.served_percent.mean, bandwidth.served_percent.stddev, bandwidth.served_percent.ci95_low, bandwidth.served_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Banda atendida (\%) na topologia Nobel-Germany: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:banda-nobel-germany}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        l1 (10$\times$1,0) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l2 (20$\times$1,5) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l3 (40$\times$2,0) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l4 (60$\times$2,5) & PETIC & 91,80 $\pm$ 3,34 & [90,56; 93,05] \\
+         & ACO & 91,86 $\pm$ 3,19 & [90,67; 93,05] \\
+         & SA & 91,95 $\pm$ 3,29 & [90,73; 93,18] \\
+         & Q-Learning & 91,88 $\pm$ 3,35 & [90,63; 93,13] \\
+        \hline
+        l5 (80$\times$3,0) & PETIC & 74,20 $\pm$ 4,50 & [72,53; 75,88] \\
+         & ACO & 74,21 $\pm$ 4,45 & [72,54; 75,87] \\
+         & SA & 72,60 $\pm$ 4,50 & [70,92; 74,28] \\
+         & Q-Learning & 74,38 $\pm$ 4,50 & [72,70; 76,06] \\
+        \hline
+        l6 (80$\times$4,0) & PETIC & 61,28 $\pm$ 4,07 & [59,76; 62,80] \\
+         & ACO & 61,31 $\pm$ 4,19 & [59,74; 62,87] \\
+         & SA & 58,56 $\pm$ 3,93 & [57,09; 60,02] \\
+         & Q-Learning & 61,28 $\pm$ 4,06 & [59,77; 62,80] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

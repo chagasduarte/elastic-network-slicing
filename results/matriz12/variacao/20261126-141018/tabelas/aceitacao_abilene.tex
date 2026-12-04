@@ -1,0 +1,20 @@
+% fonte: results/matriz12/variacao/20261126-141018/todos_agregados.csv, colunas acceptance.acceptance_percent.mean, acceptance.acceptance_percent.stddev, acceptance.acceptance_percent.ci95_low, acceptance.acceptance_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Aceitação (\%) na topologia Abilene: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:aceitacao-abilene}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        variacao (40$\times$2,0) & PETIC & 94,72 $\pm$ 2,68 & [93,72; 95,72] \\
+         & ACO & 94,73 $\pm$ 2,69 & [93,72; 95,73] \\
+         & SA & 94,67 $\pm$ 2,66 & [93,67; 95,66] \\
+         & Q-Learning & 94,75 $\pm$ 2,67 & [93,75; 95,75] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

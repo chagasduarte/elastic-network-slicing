@@ -1,0 +1,13 @@
+{
+  "topologies": ["fortaleza"],
+  "link_capacity": 800,
+  "seed": 42,
+  "repetitions": 30,
+  "algorithms": ["petic", "aco", "sa", "q-learning"],
+  "base_bandwidth": 40,
+  "noise": 0.6,
+  "profile": {"t1": 0.1, "t2": 1.2, "t3": 0.2, "t4": 1.0},
+  "load_levels": [
+    {"name": "variacao", "requests": 40, "multiplier": 2.0}
+  ]
+}

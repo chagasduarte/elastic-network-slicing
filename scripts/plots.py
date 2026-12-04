@@ -231,7 +231,8 @@ def tabela_periodos(linhas: list[dict], niveis: list[dict], topo: str,
                     caminho_csv: str) -> str:
     """Aceitação e banda atendida separadas por período, sem mistura de cargas."""
     periodos = sorted({l["period"] for l in linhas
-                       if l["topology"] == topo and l.get("period") not in (None, "")})
+                       if l["topology"] == topo and l.get("period") not in (None, "")},
+                      key=lambda p: (len(p), p))
     indice = {(l["load_level"], l["algorithm"], l["period"]): l for l in linhas
               if l["topology"] == topo and l.get("period") not in (None, "")}
     out = [

@@ -1,0 +1,20 @@
+% fonte: results/matriz12/variacao/20261126-141018/todos_agregados.csv, colunas timing.total_seconds.mean, timing.total_seconds.stddev, timing.total_seconds.ci95_low, timing.total_seconds.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% tempo de CPU medido apenas durante allocate.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Tempo total de decisão (s) na topologia Abilene: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:tempo-abilene}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        variacao (40$\times$2,0) & PETIC & 0,0479 $\pm$ 0,0042 & [0,0463; 0,0495] \\
+         & ACO & 6,6380 $\pm$ 0,4090 & [6,4853; 6,7907] \\
+         & SA & 6,2345 $\pm$ 2,4337 & [5,3258; 7,1432] \\
+         & Q-Learning & 7,8092 $\pm$ 0,4264 & [7,6500; 7,9684] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

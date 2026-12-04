@@ -1,0 +1,41 @@
+{
+  "data_hora": "2026-11-24T19:15:25",
+  "python": "3.11.16 (main, Sep  1 2026, 14:08:36) [Clang 22.1.3 ]",
+  "plataforma": "macOS-26.7.1-x86_64-i386-64bit",
+  "git": {
+    "commit": "f447d51521001a4051abfed9b59fa6137d66ae40",
+    "arvore_suja": true,
+    "arquivos_modificados": [
+      "M experiments/cli.py",
+      "?? experiments/configs/fortaleza_alta.json",
+      "?? experiments/configs/fortaleza_baixa.json",
+      "?? experiments/configs/fortaleza_variacao.json"
+    ]
+  },
+  "config": "experiments/configs/fortaleza_baixa.json",
+  "seed": 42,
+  "sobrescritas": {
+    "topologias": null,
+    "algoritmos": null,
+    "repeticoes": null,
+    "seed": null
+  },
+  "algoritmos": [
+    "petic",
+    "aco",
+    "sa",
+    "q-learning"
+  ],
+  "modo": "completo",
+  "celulas": [
+    {
+      "topology": "fortaleza",
+      "load_level": "baixa",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    }
+  ],
+  "duracao_segundos": 35.25699848400109,
+  "celulas_executadas": 1,
+  "celulas_puladas": 0
+}

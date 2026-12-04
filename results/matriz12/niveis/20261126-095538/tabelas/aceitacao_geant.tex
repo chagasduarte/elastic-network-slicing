@@ -1,0 +1,45 @@
+% fonte: results/matriz12/niveis/20261126-095538/todos_agregados.csv, colunas acceptance.acceptance_percent.mean, acceptance.acceptance_percent.stddev, acceptance.acceptance_percent.ci95_low, acceptance.acceptance_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Aceitação (\%) na topologia GÉANT: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:aceitacao-geant}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        l1 (10$\times$1,0) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l2 (20$\times$1,5) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l3 (40$\times$2,0) & PETIC & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & ACO & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & SA & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+         & Q-Learning & 100,00 $\pm$ 0,00 & [100,00; 100,00] \\
+        \hline
+        l4 (60$\times$2,5) & PETIC & 99,73 $\pm$ 0,59 & [99,51; 99,95] \\
+         & ACO & 99,75 $\pm$ 0,53 & [99,55; 99,94] \\
+         & SA & 99,74 $\pm$ 0,47 & [99,56; 99,91] \\
+         & Q-Learning & 99,72 $\pm$ 0,58 & [99,50; 99,94] \\
+        \hline
+        l5 (80$\times$3,0) & PETIC & 93,94 $\pm$ 2,58 & [92,98; 94,91] \\
+         & ACO & 94,14 $\pm$ 2,61 & [93,17; 95,12] \\
+         & SA & 92,28 $\pm$ 2,38 & [91,40; 93,17] \\
+         & Q-Learning & 93,98 $\pm$ 2,66 & [92,99; 94,98] \\
+        \hline
+        l6 (80$\times$4,0) & PETIC & 85,26 $\pm$ 1,93 & [84,54; 85,98] \\
+         & ACO & 85,48 $\pm$ 1,99 & [84,73; 86,22] \\
+         & SA & 80,70 $\pm$ 1,82 & [80,02; 81,38] \\
+         & Q-Learning & 85,35 $\pm$ 2,07 & [84,57; 86,12] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

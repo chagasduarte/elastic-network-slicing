@@ -1,0 +1,20 @@
+% fonte: results/matriz12/variacao/20261126-141018/todos_agregados.csv, colunas bandwidth.served_percent.mean, bandwidth.served_percent.stddev, bandwidth.served_percent.ci95_low, bandwidth.served_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Banda atendida (\%) na topologia Nobel-Germany: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:banda-nobel-germany}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        variacao (40$\times$2,0) & PETIC & 99,24 $\pm$ 1,53 & [98,66; 99,81] \\
+         & ACO & 99,26 $\pm$ 1,37 & [98,75; 99,77] \\
+         & SA & 99,27 $\pm$ 1,22 & [98,81; 99,73] \\
+         & Q-Learning & 99,23 $\pm$ 1,54 & [98,66; 99,81] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

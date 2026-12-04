@@ -1,0 +1,20 @@
+% fonte: results/matriz12/variacao/20261126-141018/todos_agregados.csv, colunas bandwidth.served_percent.mean, bandwidth.served_percent.stddev, bandwidth.served_percent.ci95_low, bandwidth.served_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Banda atendida (\%) na topologia Abilene: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:banda-abilene}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        variacao (40$\times$2,0) & PETIC & 89,34 $\pm$ 5,17 & [87,40; 91,27] \\
+         & ACO & 89,34 $\pm$ 5,20 & [87,40; 91,28] \\
+         & SA & 89,27 $\pm$ 5,03 & [87,39; 91,15] \\
+         & Q-Learning & 89,39 $\pm$ 5,08 & [87,49; 91,29] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

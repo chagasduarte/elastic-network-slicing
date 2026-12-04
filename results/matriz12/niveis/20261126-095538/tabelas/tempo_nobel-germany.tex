@@ -1,0 +1,45 @@
+% fonte: results/matriz12/niveis/20261126-095538/todos_agregados.csv, colunas timing.total_seconds.mean, timing.total_seconds.stddev, timing.total_seconds.ci95_low, timing.total_seconds.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% tempo de CPU medido apenas durante allocate.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Tempo total de decisão (s) na topologia Nobel-Germany: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:tempo-nobel-germany}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        l1 (10$\times$1,0) & PETIC & 0,0086 $\pm$ 0,0011 & [0,0082; 0,0091] \\
+         & ACO & 1,2086 $\pm$ 0,1637 & [1,1474; 1,2697] \\
+         & SA & 1,0802 $\pm$ 0,4193 & [0,9236; 1,2368] \\
+         & Q-Learning & 1,6864 $\pm$ 0,2110 & [1,6076; 1,7652] \\
+        \hline
+        l2 (20$\times$1,5) & PETIC & 0,0183 $\pm$ 0,0024 & [0,0174; 0,0192] \\
+         & ACO & 2,5688 $\pm$ 0,2805 & [2,4640; 2,6735] \\
+         & SA & 2,1777 $\pm$ 0,7915 & [1,8822; 2,4732] \\
+         & Q-Learning & 3,2175 $\pm$ 0,2730 & [3,1155; 3,3194] \\
+        \hline
+        l3 (40$\times$2,0) & PETIC & 0,0473 $\pm$ 0,0187 & [0,0403; 0,0542] \\
+         & ACO & 6,3893 $\pm$ 0,4684 & [6,2144; 6,5642] \\
+         & SA & 5,0015 $\pm$ 0,8076 & [4,6999; 5,3030] \\
+         & Q-Learning & 6,5623 $\pm$ 0,3990 & [6,4133; 6,7112] \\
+        \hline
+        l4 (60$\times$2,5) & PETIC & 0,0752 $\pm$ 0,0045 & [0,0735; 0,0769] \\
+         & ACO & 10,4327 $\pm$ 0,5990 & [10,2091; 10,6564] \\
+         & SA & 9,4542 $\pm$ 2,4937 & [8,5231; 10,3852] \\
+         & Q-Learning & 9,5280 $\pm$ 0,3406 & [9,4009; 9,6552] \\
+        \hline
+        l5 (80$\times$3,0) & PETIC & 0,1077 $\pm$ 0,0464 & [0,0904; 0,1250] \\
+         & ACO & 13,2473 $\pm$ 0,6694 & [12,9974; 13,4973] \\
+         & SA & 13,0785 $\pm$ 5,4886 & [11,0292; 15,1277] \\
+         & Q-Learning & 10,9499 $\pm$ 0,3870 & [10,8054; 11,0944] \\
+        \hline
+        l6 (80$\times$4,0) & PETIC & 0,0938 $\pm$ 0,0040 & [0,0924; 0,0953] \\
+         & ACO & 12,1586 $\pm$ 0,4574 & [11,9878; 12,3294] \\
+         & SA & 11,8104 $\pm$ 4,3887 & [10,1719; 13,4490] \\
+         & Q-Learning & 9,9464 $\pm$ 0,2903 & [9,8381; 10,0548] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

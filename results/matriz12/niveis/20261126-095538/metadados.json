@@ -1,0 +1,143 @@
+{
+  "data_hora": "2026-11-26T09:55:38",
+  "python": "3.11.16 (main, Sep  1 2026, 14:08:36) [Clang 22.1.3 ]",
+  "plataforma": "macOS-26.7.1-x86_64-i386-64bit",
+  "git": {
+    "commit": "f447d51521001a4051abfed9b59fa6137d66ae40",
+    "arvore_suja": true,
+    "arquivos_modificados": [
+      "M experiments/cli.py",
+      " M experiments/configs/default.json",
+      "?? experiments/configs/bateria1_geant.json",
+      "?? experiments/configs/cenario_variacao.json"
+    ]
+  },
+  "config": "experiments/configs/default.json",
+  "seed": 42,
+  "sobrescritas": {
+    "topologias": null,
+    "algoritmos": null,
+    "repeticoes": null,
+    "seed": null
+  },
+  "algoritmos": [
+    "petic",
+    "aco",
+    "sa",
+    "q-learning"
+  ],
+  "modo": "completo",
+  "celulas": [
+    {
+      "topology": "abilene",
+      "load_level": "l1",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "abilene",
+      "load_level": "l2",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "abilene",
+      "load_level": "l3",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "abilene",
+      "load_level": "l4",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "abilene",
+      "load_level": "l5",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "abilene",
+      "load_level": "l6",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l1",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l2",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l3",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l4",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l5",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "nobel-germany",
+      "load_level": "l6",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l1",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l2",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l3",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l4",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l5",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    },
+    {
+      "topology": "geant",
+      "load_level": "l6",
+      "repetitions": 30,
+      "unit": "independent_scenario"
+    }
+  ],
+  "duracao_segundos": 15278.434139899999,
+  "celulas_executadas": 18,
+  "celulas_puladas": 0
+}

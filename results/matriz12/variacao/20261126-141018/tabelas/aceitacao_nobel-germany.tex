@@ -1,0 +1,20 @@
+% fonte: results/matriz12/variacao/20261126-141018/todos_agregados.csv, colunas acceptance.acceptance_percent.mean, acceptance.acceptance_percent.stddev, acceptance.acceptance_percent.ci95_low, acceptance.acceptance_percent.ci95_high
+% escopo summary; unidade amostral: cenário independente; desvio-padrão amostral (n-1) e IC 95% entre cenários.
+% os algoritmos compartilham as requisições em cada cenário.
+\begin{table}[htb]
+    \centering
+    \small
+    \caption{Aceitação (\%) na topologia Nobel-Germany: média $\pm$ desvio-padrão amostral [IC 95\%]}
+    \label{tab:aceitacao-nobel-germany}
+    \begin{tabular}{llcc}
+        \hline
+        Nível (req.$\times$mult.) & Algoritmo & Média $\pm$ desvio & IC 95\% \\
+        \hline
+        variacao (40$\times$2,0) & PETIC & 99,67 $\pm$ 0,64 & [99,43; 99,91] \\
+         & ACO & 99,68 $\pm$ 0,55 & [99,47; 99,89] \\
+         & SA & 99,69 $\pm$ 0,51 & [99,50; 99,88] \\
+         & Q-Learning & 99,68 $\pm$ 0,65 & [99,44; 99,92] \\
+        \hline
+    \end{tabular}
+    \fonte{Elaborado pelo autor.}
+\end{table}

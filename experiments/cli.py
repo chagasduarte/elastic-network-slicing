@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from contracts.abilene_topology import create_abilene_graph
-from contracts.create_topo import create_test_graph
+from contracts.create_topo import create_test_graph, create_test_graph_fortal
 from contracts.geant_topology import create_geant_graph
 from contracts.germany50_topology import create_germany50_graph
 from contracts.nobel_germany_topology import create_nobel_germany_graph
@@ -25,6 +25,7 @@ TOPOLOGIES = {
     "abilene": create_abilene_graph,
     "nobel-germany": create_nobel_germany_graph,
     "geant": create_geant_graph,
+    "fortaleza": create_test_graph_fortal,
     "germany50": create_germany50_graph,
 }
 ALGORITHMS = ("petic", "aco", "sa", "q-learning")
