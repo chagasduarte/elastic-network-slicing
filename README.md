@@ -39,7 +39,7 @@ O padrão continua sendo PETIC; a semente padrão é `42`. A semente controla os
 
 ### Cenário padrão
 
-A configuração atual de [main.py](main.py) usa:
+A demonstração de [main.py](main.py) usa a Germany50, mantida só como cenário exploratório (a matriz do TCC usa Abilene, Nobel-Germany e GEANT):
 
 | Parâmetro | Valor |
 | --- | --- |
@@ -116,11 +116,10 @@ As contagens e capacidades abaixo correspondem às implementações presentes no
 | Topologia | Nós | Enlaces | Capacidade por enlace (Mbps) | Função de criação |
 | --- | ---: | ---: | --- | --- |
 | Teste sintético | 12 | 23 | 40 a 320 | [`create_test_graph()`](contracts/create_topo.py) |
-| Fortaleza experimental | 12 | 23 | 40 a 320 | [`create_test_graph_fortal()`](contracts/create_topo.py) |
 | Abilene | 12 | 15 | 14 enlaces de 9920 e 1 de 2480 | [`create_abilene_graph(capacity_scale=1.0)`](contracts/abilene_topology.py) |
 | Nobel-Germany | 17 | 26 | 800 | [`create_nobel_germany_graph(link_capacity=800)`](contracts/nobel_germany_topology.py) |
 | GEANT | 22 | 36 | 40000 | [`create_geant_graph(link_capacity=40000)`](contracts/geant_topology.py) |
-| Germany50 | 50 | 88 | 800 | [`create_germany50_graph(modules_per_link=20)`](contracts/germany50_topology.py) |
+| Germany50 (apenas exploratória, fora da matriz do TCC) | 50 | 88 | 800 | [`create_germany50_graph(modules_per_link=20)`](contracts/germany50_topology.py) |
 
 Para usar GEANT com capacidades de 800 Mbps, por exemplo, substitua a criação de `graph` e use o import correspondente:
 
@@ -132,7 +131,7 @@ graph = create_geant_graph(link_capacity=800)
 
 Nos módulos Abilene, Nobel-Germany, GEANT e Germany50, os dicionários `NODE_LOCATIONS`, `ORIGINAL_NODE_NAMES` e `NODE_COORDINATES` associam os identificadores às localidades, aos nomes de origem e às coordenadas. A Germany50 usa identificadores de `A` a `Z` e de `AA` a `AX`. Consulte também [a documentação das topologias](contracts/README.md).
 
-Os comentários desses módulos descrevem a conectividade como transcrita de instâncias da SNDlib. As capacidades incluem adaptações para os experimentos: na Germany50, cada enlace recebe `40 * modules_per_link` Mbps, resultando em 800 Mbps por padrão. Esse valor é uma escolha do simulador. Em Fortaleza, os locais representam pontos reais, enquanto as conexões e capacidades são experimentais.
+Os comentários desses módulos descrevem a conectividade como transcrita de instâncias da SNDlib. As capacidades incluem adaptações para os experimentos: na Germany50, cada enlace recebe `40 * modules_per_link` Mbps, resultando em 800 Mbps por padrão. Esse valor é uma escolha do simulador.
 
 ### Escolher um algoritmo
 
